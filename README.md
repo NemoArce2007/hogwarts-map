@@ -20,6 +20,7 @@ npm run dev
 打开[本地地图](http://127.0.0.1:5193/)。请使用支持 WebGL 2 的浏览器并启用硬件加速。
 
 - `npm run build` 执行类型检查，生成可直接托管的 `dist/`。运行 `npm run preview` 可预览生产构建。
+- 在 Vercel 导入仓库时，将生产分支设为 `main`。仓库中的 [`vercel.json`](vercel.json) 指定了安装命令、构建命令和输出目录。连接后，推送到 `main` 会自动发布，其他分支可预览。
 - `npm run offline` 在项目根目录生成 `霍格沃茨地图.html`。双击即可离线浏览，贴图、字体和音效均随文件提供。
 
 ## 浏览地图
