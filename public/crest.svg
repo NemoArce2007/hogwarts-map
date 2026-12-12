@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 114" fill="none">
+<defs>
+ <linearGradient id="a" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#ffe8ac"/><stop offset=".52" stop-color="#efca7d"/><stop offset="1" stop-color="#c49851"/></linearGradient>
+ <g id="fern" stroke="url(#a)" stroke-width="1.8" stroke-linecap="round">
+  <path d="M38 94Q5 79 12 43M14 70Q2 66 3 53Q12 59 14 70M20 80Q8 81 4 71Q16 73 20 80M31 90Q16 92 11 85Q22 83 31 90M11 57Q1 45 7 37Q13 46 11 57M13 45Q11 33 17 26Q20 37 13 45"/>
+  <path d="M38 96Q31 99 25 96M18 29Q19 16 30 17Q37 19 33 24Q29 26 28 22"/>
+ </g>
+ <path id="spark" d="m0-6 1.6 4.4L6 0 1.6 1.6 0 6-1.6 1.6-6 0l4.4-1.6Z" fill="#ffe2a0"/>
+</defs>
+<use href="#fern"/><use href="#fern" transform="translate(100)scale(-1 1)"/>
+<g stroke="url(#a)" stroke-linejoin="round">
+ <path d="m50 13 3.7 10 9-2.7-2.1 8.3H39.4l-2.1-8.3 9 2.7Z" fill="#c99a4e" stroke-width="1.5"/>
+ <path fill="#14202a" stroke-width="2.8" d="M50 27Q32 37 18 33L20 59Q20 81 50 95Q80 81 80 59L82 33Q68 37 50 27Z"/>
+ <path stroke-width="1.3" d="M50 32Q34 40 23 38L25 59Q25 77 50 89Q75 77 75 59L77 38Q66 40 50 32Z"/>
+ <path d="M34 45h13l-3 3v10h12V48l-3-3h13l-3.5 3v22l4 2H53l3-3V61H44v8l3 3H33.5l4-2V48Z" fill="url(#a)"/>
+ <path d="m19 28 5 6m8-23 6 4M81 28l-5 6m-8-23-6 4M33 103l17-7 17 7" stroke-width="1.8"/>
+</g>
+<use href="#spark" x="50" y="7"/><use href="#spark" x="50" y="105"/><use href="#spark" transform="translate(50,79)scale(.62)"/><use href="#spark" transform="translate(50,39)scale(.58)"/>
+</svg>

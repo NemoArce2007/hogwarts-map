@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vercel/
+.local/
+霍格沃茨地图.html
+*.local
+.DS_Store
+*.zip
+.env
+.env.*
+__pycache__/
+*.pyc
